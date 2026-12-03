@@ -272,9 +272,9 @@ Emwm*useRootWindow: False
 
 ! --- 字体与渲染 (Xft 现代字体支持) ---
 ! 推荐安装 "DejaVu Sans Mono" 和 "WenQuanYi Micro Hei" (文泉驿微米黑) 以完美显示中文
-urxvt*font:       xft:Ubuntu Mono:pixelsize=20,xft:Maple Mono NF CN:pixelsize=20
-urxvt*boldFont:   xft:Ubuntu Mono:pixelsize=20:style=Bold,xft:Maple Mono NF CN:pixelsize=20:style=Bold
-urxvt*italicFont: xft:Ubuntu Mono:pixelsize=20:style=Italic,xft:Maple Mono NF CN:pixelsize=20:style=Italic
+urxvt*font:       xft:OpenMono:pixelsize=22,xft:Maple Mono NF CN:pixelsize=20
+urxvt*boldFont:   xft:OpenMono:pixelsize=22:style=Bold,xft:Maple Mono NF CN:pixelsize=20:style=Bold
+urxvt*italicFont: xft:OpenMono:pixelsize=22:style=Italic,xft:Maple Mono NF CN:pixelsize=20:style=Italic
 
 ! 字符间距微调:防止部分英文字体或中文字体在 urxvt 中因字宽计算错误产生重叠
 urxvt*letterSpace:           -1
